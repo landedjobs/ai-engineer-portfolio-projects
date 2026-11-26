@@ -24,3 +24,11 @@ The [catalog](../catalog/) tells you *what* to build. These guides tell you *how
 - Show real failures, not just the best run.
 
 **Templates:** [project README](../templates/project-readme.md) · [eval report](../templates/eval-report.md) · [presenting your project](../templates/presenting-your-project.md)
+
+---
+
+<!-- landed-apply-cta -->
+<table><tr><td>
+<b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-engineer-portfolio-projects&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-engineer-portfolio-projects&amp;utm_content=guide-apply-file">Auto-apply to AI engineer jobs that match you →</a></b><br>
+Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
+</td></tr></table>

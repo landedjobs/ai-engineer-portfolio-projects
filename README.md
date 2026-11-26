@@ -18,18 +18,25 @@
 
 </div>
 
+<!-- landed-for -->
+**For:** AI Engineer · LLM Engineer · ML Engineer · AI Product Engineer · career switchers · students and new grads
+
 <!-- landed-apply-cta -->
 <table><tr><td>
 <b>⚡ <a href="https://app.landed.jobs/signup?from=github&amp;cta=github-guide-apply&amp;item=ai-engineer-portfolio-projects&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=github-ai-engineer-portfolio-projects&amp;utm_content=guide-apply">Auto-apply to AI engineer jobs that match you →</a></b><br>
 Upload your resume once. <a href="https://www.landed.jobs">landed</a> finds the roles that fit you and applies within hours of them going live, so you actually hear back.
 </td></tr></table>
 
+**Also in this family:** [AI engineer interview](https://github.com/landedjobs/awesome-ai-engineer-interview) · [AI engineer resume examples](https://github.com/landedjobs/ai-engineer-resume-examples) · [Projects to land an AI job](https://github.com/landedjobs/projects-to-land-an-ai-job)
+
+**Hiring now:** [live AI Engineer roles](https://github.com/landedjobs/ai-engineer-jobs) · [live new grad and entry level roles](https://github.com/landedjobs/new-grad-and-entry-level-tech-jobs), refreshed every 2 days
+
 
 ---
 
 This is the **broad, browsable catalog**: 86 distinct, buildable AI engineering projects across 10 themes, each tagged with a difficulty, the exact skills it proves, and 1–3 typed, license-noted reference resources. **Pick by your skill gap, not by vibe:** find the theme where your portfolio is thinnest, ship 3–5 projects with real evals and a live URL, and write each README as a product spec. **One production project with proper evals beats five tutorial clones**: hiring managers scan for observability, error handling, eval rigor, and a live link in about 90 seconds.
 
-> ⭐ **Star this repo**: it's the full catalog behind the 12-project shortlist, refreshed for 2026.
+> ⭐ Star it to find it again when you pick your next project. 🍴 Fork it to track the projects you build.
 
 > [!NOTE]
 > **Want just the top 12 that actually land jobs?** This catalog is breadth. For the curated, opinionated shortlist of the highest-signal builds, the ones hiring managers scan for, see the sibling repo **[projects-to-land-an-ai-job →](https://github.com/landedjobs/projects-to-land-an-ai-job)**.
